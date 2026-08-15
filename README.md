@@ -2,7 +2,7 @@ Transformar complexidade em clareza é o que me move, seja em uma arquitetura de
 
  
 
-Atuo como Software Engineer na Meta e também de forma autônoma, desenvolvendo soluções web, mobile e APIs que vão da concepção à produção. Meu foco está em entender o problema antes de escrever a primeira linha, e garantir que a entrega final seja software sólido, escalável e que faça sentido pro negócio.
+Atuo como Software Engineer na Insi Global e também de forma autônoma, desenvolvendo soluções web, mobile e APIs que vão da concepção à produção. Meu foco está em entender o problema antes de escrever a primeira linha, e garantir que a entrega final seja software sólido, escalável e que faça sentido pro negócio.
 
  
 
