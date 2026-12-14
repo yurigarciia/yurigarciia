@@ -24,15 +24,25 @@
 
 ## 🏗️ What I've delivered
 
-<div align="center">
+### 🧩 End-to-end products
+- 🎓 **Education platform:** owned the entire system of a public-exam prep school: back office, sales management, sales website and student portal
+- 🎬 **Streaming:** mobile app delivering paid content
+- 📊 **ERP:** business management applications
+- 📱 **App Store:** React Native app maintained and published for iOS
 
-| Area | Delivery |
-|---|---|
-| 🧾 **Tax & fiscal** | Critical APIs integrating Brazilian e-invoicing and transport documents (NF-e, MDF-e, CT-e) |
-| 🚚 **Logistics** | Complex route optimization systems in a corporate environment |
-| 📱 **Mobile** | Apps published and maintained in production |
+### 🏢 Enterprise & integrations
+- 🧾 **Fiscal integrations:** critical APIs for Brazilian e-invoicing and transport documents (NF-e, MDF-e, CT-e)
+- 🚚 **Logistics:** complex route optimization systems, with OpenStreetMap-based routing and a PostgreSQL-heavy backend
+- ⚡ **Distributed systems:** event-driven services with Kafka, BFF and hexagonal architecture
+- 💰 **Finance & tracking:** bank slip (boleto) reconciliation and GPS tracking analytics
+- 🗄️ **Legacy systems:** integration and data access over Firebird databases
+- ☁️ **Cloud:** environment setup and configuration (AWS, Google Cloud, DigitalOcean)
 
-</div>
+### 🏆 Highlights
+- 🥇 **Code Race 2026 winner** with team Impetus, building **AgroPlanner**, a platform for rural producers (NestJS, DDD, Python AI service)
+- 🚀 Selected for **Insi Global's Talents Acceleration Program**, one of 23 people out of 3,000+ employees
+- 🤖 Built [**CorretorAMF**](https://github.com/yurigarciia/corretor-amf), a deployed AI checker for academic formatting rules
+- 🎤 Speaker on AI engineering: *Prompt Engineering vs Harness Engineering* and AI best practices
 
 > Before the first line of code, I understand the problem. A good engineer knows how to listen, question and communicate.
 
