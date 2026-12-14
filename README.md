@@ -6,9 +6,9 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/SEU_LINKEDIN)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:SEU_EMAIL)
-![Visitas](https://komarev.com/ghpvc/?username=SEU_USUARIO&style=for-the-badge&color=2c5364&label=VISITAS)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/yuri.garciia)
+[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yuri_garcia2004@hotmail.com)
+![Visitas](https://komarev.com/ghpvc/?username=yuri.garciia&style=for-the-badge&color=2c5364&label=VISITAS)
 
 </div>
 
