@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Yuri&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20%7C%20Backend%2C%20Web%20%26%20Mobile&descAlignY=57&descSize=18" width="100%" alt="Yuri - Software Engineer" />
+<img src="./banner.svg" width="100%" alt="Yuri - Software Engineer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Transformar+complexidade+em+clareza;APIs%2C+microservi%C3%A7os+e+mobile;Entender+o+problema+antes+de+codar" alt="Transformar complexidade em clareza" />
 
